@@ -5,6 +5,8 @@ import { Calendar } from "lucide-react"
 
 export const TrustedClients: React.FC = () => {
   const clientImages = [
+    "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daf2793bad8381086df69d.png",
+    "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daf27959de571fbb4dc57a.png",
     "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daed626cca5b74755313c4.png",
     "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daed62d6293ba5110e90d2.png",
     "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daed62814115dba0d11d64.png",
@@ -25,6 +27,7 @@ export const TrustedClients: React.FC = () => {
     "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daed623db19b3df94a2c9c.png",
     "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daed62fab700014902a39f.png",
     "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daed62d6293b61660e90d3.png",
+    "https://storage.googleapis.com/msgsndr/FFZVCsG7Awyv1RFevnwQ/media/68daf279f2a4d371e361e1e9.png",
   ]
 
   return (
