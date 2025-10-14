@@ -10,6 +10,7 @@ import { TrustedClients } from "./components/TrustedClients"
 import { Contact } from "./components/Contact"
 import { Footer } from "./components/Footer"
 import { WaveSection } from "./components/WaveSection"
+import { StickyBookingHeader } from "./components/StickyBookingHeader"
 
 function App() {
   useEffect(() => {
@@ -62,6 +63,8 @@ function App() {
 
   return (
     <div className="min-h-screen bg-slate-900">
+      <StickyBookingHeader />
+
       <Header />
 
       <WaveSection className="text-slate-800 -mt-1" />

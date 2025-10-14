@@ -80,7 +80,7 @@ export const TrustedClients: React.FC = () => {
             className="inline-flex items-center justify-center gap-3 bg-gradient-to-r from-blue-600 via-cyan-600 to-blue-600 bg-[length:200%_100%] text-white px-8 py-4 rounded-full font-semibold text-lg hover:shadow-2xl hover:scale-105 transition-all duration-300 hover-lift animate-glow group"
           >
             <Calendar className="w-5 h-5 group-hover:rotate-12 transition-transform duration-300" />
-            Book a Call
+            Book a Free Consultation
           </a>
         </div>
       </div>
